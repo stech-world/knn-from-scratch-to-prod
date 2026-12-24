@@ -1,0 +1,13 @@
+{
+  "best_params": {
+    "geo__weight": 40,
+    "knn__n_neighbors": 5,
+    "knn__p": 1,
+    "knn__weights": "distance"
+  },
+  "test": {
+    "MAE ($)": 26221.167366098198,
+    "RMSE ($)": 42512.36650663251,
+    "R2": 0.8620811261213747
+  }
+}
